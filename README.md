@@ -83,3 +83,9 @@ All captures below are taken from the real built Electron app running on a headl
 ![In-app changelog viewer showing v1.0.0 entry](huishots/changelog.png)
 
 *Changelog panel showing the v1.0.0 release entry describing the first public version of the application.*
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
